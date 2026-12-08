@@ -1,41 +1,65 @@
-# Credit Card Transaction Analysis Dashboard
+# 💳 Credit Card Transaction Analysis Dashboard
 
-## Project Overview
-This project focuses on analyzing credit card transactions using Power BI to understand customer spending behaviour, monthly expenditure trends, and category-wise spending distribution.
+An interactive **Power BI dashboard** designed to analyze credit card transactions, understand customer spending behaviour, and identify monthly and category-wise spending patterns.
 
-## Dashboard Preview
+## 📊 Dashboard Preview
 
-![Credit Card Transaction Dashboard](dashboard.png)
+![Credit Card Transaction Analysis Dashboard](https://github.com/jesh1999/Credit-Card-Transaction-Analysis/raw/main/dashboard.png)
 
-## Key Performance Indicators (KPIs)
-- Total Spend: $76.12K
-- Total Transactions: 1,255
-- Average Transaction Value: $60.65
+## 🎯 Project Objectives
 
-## Dashboard Features
-1. **KPI Overview:** Displays total spending, transaction count, and average transaction value.
-2. **Monthly Spending Analysis:** Visualizes spending trends from January to December.
-3. **Category-wise Spending:** Uses a donut chart to analyze spending across different categories.
-4. **Customer Filter:** Allows users to filter the dashboard by individual customer.
+- Analyze overall credit card spending and transaction activity.
+- Identify monthly spending trends and patterns.
+- Understand customer spending distribution across categories.
+- Enable customer-level analysis through interactive filtering.
 
-## Tools & Technologies
-- Power BI
-- Power Query
-- DAX
-- Microsoft Excel
-- Canva
+## 📈 Key Performance Indicators
 
-## Dataset
-Source: [Credit Card Transactions Dataset – Kaggle](https://www.kaggle.com/datasets/priyamchoksi/credit-card-transactions-dataset/data)
+| Metric | Value |
+|---|---:|
+| Total Spend | $76.12K |
+| Total Transactions | 1,255 |
+| Average Transaction Value | $60.65 |
 
-Dataset License: Apache License 2.0
+## 🔍 Key Dashboard Features
+
+- **KPI Analysis:** Tracks total spend, transaction volume, and average transaction value.
+- **Monthly Spending Trends:** Compares credit card expenditure across all 12 months.
+- **Category-wise Analysis:** Visualizes spending distribution across Shop Online, Personal Care, Home, and Entertainment.
+- **Customer-level Filtering:** Enables interactive analysis by individual customer.
+
+## 🛠️ Tools & Technologies
+
+- Power BI – Dashboard development and visualization
+- Power Query – Data cleaning and transformation
+- DAX – Measures and calculations
+- Microsoft Excel – Data preparation
+- Canva – Dashboard background design
+
+## 📂 Dataset
+
+**Source:** [Credit Card Transactions – Kaggle](https://www.kaggle.com/datasets/priyamchoksi/credit-card-transactions-dataset/data)
+
+**License:** Apache License 2.0
 
 The dataset was cleaned and formatted for analysis.
 
-## Project Objective
-To analyze customer transaction behaviour, identify spending patterns, and present meaningful financial insights through an interactive Power BI dashboard.
+## 💡 Business Value
 
-## Author
-Jasmeen Bisoi
+This dashboard demonstrates how transaction data can be transformed into meaningful insights to support:
+
+- Customer spending behaviour analysis
+- Monthly expenditure monitoring
+- Spending category analysis
+- Transaction-level performance tracking
+## 📊 Dashboard Preview
+
+<p align="center">
+  <img src="https://github.com/jesh1999/Credit-Card-Transaction-Analysis/raw/main/dashboard.png"
+       alt="Credit Card Transaction Analysis Dashboard"
+       width="100%">
+</p>
 
 Investment Operations | Financial Markets | Data Analytics
+
+[GitHub](https://github.com/jesh1999) · [LinkedIn](https://www.linkedin.com/in/jasmeen-bisoi/)
