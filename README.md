@@ -53,9 +53,10 @@ This dashboard demonstrates how transaction data can be transformed into meaning
 - Spending category analysis
 - Transaction-level performance tracking
 ## 📊 Dashboard Preview
+## 📊 Dashboard Preview
 
 <p align="center">
-  <img src="https://github.com/jesh1999/Credit-Card-Transaction-Analysis/raw/main/dashboard.png"
+  <img src="Credit%20Card%20Transaction%20Analysis%20Dashboard%20in%20PowerBI.png"
        alt="Credit Card Transaction Analysis Dashboard"
        width="100%">
 </p>
